@@ -1,0 +1,22 @@
+{
+  "name": "http-delta",
+  "version": "0.1.1",
+  "description": "Drop-in performance accelerator for Express and Fastify",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "express",
+    "fastify",
+    "performance",
+    "http",
+    "nodejs"
+  ],
+  "author": "Srikant Pandey",
+  "license": "MIT"
+}
